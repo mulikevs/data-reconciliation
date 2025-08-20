@@ -1,0 +1,22 @@
+# Node.js dependencies
+/node_modules/
+/package-lock.json
+
+# Inputkeyboard
+.DS_Store
+
+# Input files
+System1.xlsx
+System2.csv
+
+# Output files
+ReconciliationReport_*.xlsx
+
+# Logs and temporary files
+*.log
+npm-debug.log
+yarn-error.log
+
+# Environment and configuration files
+.env
+.vscode/
